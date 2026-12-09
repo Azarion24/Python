@@ -1,0 +1,2 @@
+# Generated HTML output should not count as the repository's main language
+*.html linguist-generated
